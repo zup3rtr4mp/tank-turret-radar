@@ -1,6 +1,6 @@
 # Turret radar on FRDM-KL25Z
 
-![build](https://github.com/zup3rtr4mp/tank-turret-radar/actions/workflows/build.yml/badge.svg)
+![build](https://github.com/yusufcemalyilmaz/tank-turret-radar/actions/workflows/build.yml/badge.svg)
 
 A small tank turret on two servos with an HC-SR04 ultrasonic sensor. Drive it with a joystick, or let it scan, lock onto a nearby object and look for it again when it moves. Bare metal C, no HAL.
 
